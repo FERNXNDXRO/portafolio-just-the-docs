@@ -30,6 +30,19 @@ El diseño de las piezas se trabajó en un programa de dibujo y se cargó en la 
 
 ![Acomodo de las piezas para el corte láser](assets/img/semana-3/acomodo-para-corte-laser.jpeg)
 
+### Procedimiento de corte en la máquina láser
+
+Primero se preparó el diseño en la interfaz de Glowforge y se acomodaron las piezas sobre el material. Después, la máquina realizó el corte de las figuras en la lámina de MDF.
+
+![Preparación del diseño en la interfaz de Glowforge]({{ '/assets/img/semana-3/proceso-glowforge-interfaz.jpeg' | relative_url }})
+
+![Corte de las piezas en la máquina láser Glowforge]({{ '/assets/img/semana-3/proceso-corte-laser.jpeg' | relative_url }})
+
+<video controls preload="metadata" style="display:block;width:100%;max-width:760px;margin:18px auto;border-radius:10px;">
+  <source src="{{ '/assets/videos/corte-laser-semana-3.mp4' | relative_url }}" type="video/mp4">
+  Tu navegador no puede reproducir este video.
+</video>
+
 La presentación de la actividad identifica la máquina como una **Glowforge Pro**. El manual indica revisar el archivo y el material antes del corte, mantener cerrada la tapa mientras la máquina trabaja y usar la ventilación del laboratorio.
 
 ## Piezas cortadas y armado
