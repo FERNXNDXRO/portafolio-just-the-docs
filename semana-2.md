@@ -86,28 +86,28 @@ Botón normalmente abierto utilizado como entrada digital para enviar una señal
 
 # Prácticas
 
-Realicé **16 prácticas de Arduino**, documentadas mediante videos. Las evidencias están organizadas en la carpeta de Google Drive correspondiente.
+Realicé **16 prácticas de Arduino**, documentadas mediante videos individuales de YouTube. Cada práctica cuenta con su enlace directo para consultar la demostración.
 
 ## Evidencias de las prácticas
 
 | Práctica | Evidencia |
 |---|---|
-| 01 — Arduino 1 | [▶️ Ver video](https://drive.google.com/drive/folders/1PZON3fq6U52o09Jvimv5RmKZLp7TAL8l?usp=sharing) |
-| 02 — Arduino 2 | [▶️ Ver video](https://drive.google.com/drive/folders/1PZON3fq6U52o09Jvimv5RmKZLp7TAL8l?usp=sharing) |
-| 03 — Arduino 3 | [▶️ Ver video](https://drive.google.com/drive/folders/1PZON3fq6U52o09Jvimv5RmKZLp7TAL8l?usp=sharing) |
-| 04 — Arduino 4 | [▶️ Ver video](https://drive.google.com/drive/folders/1PZON3fq6U52o09Jvimv5RmKZLp7TAL8l?usp=sharing) |
-| 05 — Arduino 5 | [▶️ Ver video](https://drive.google.com/drive/folders/1PZON3fq6U52o09Jvimv5RmKZLp7TAL8l?usp=sharing) |
-| 06 — Arduino 6 | [▶️ Ver video](https://drive.google.com/drive/folders/1PZON3fq6U52o09Jvimv5RmKZLp7TAL8l?usp=sharing) |
-| 07 — Arduino 7 | [▶️ Ver video](https://drive.google.com/drive/folders/1PZON3fq6U52o09Jvimv5RmKZLp7TAL8l?usp=sharing) |
-| 08 — Arduino 8 | [▶️ Ver video](https://drive.google.com/drive/folders/1PZON3fq6U52o09Jvimv5RmKZLp7TAL8l?usp=sharing) |
-| 09 — Arduino 9 | [▶️ Ver video](https://drive.google.com/drive/folders/1PZON3fq6U52o09Jvimv5RmKZLp7TAL8l?usp=sharing) |
-| 10 — Arduino 10 | [▶️ Ver video](https://drive.google.com/drive/folders/1PZON3fq6U52o09Jvimv5RmKZLp7TAL8l?usp=sharing) |
-| 11 — Arduino 11 | [▶️ Ver video](https://drive.google.com/drive/folders/1PZON3fq6U52o09Jvimv5RmKZLp7TAL8l?usp=sharing) |
-| 12 — Arduino 12 | [▶️ Ver video](https://drive.google.com/drive/folders/1PZON3fq6U52o09Jvimv5RmKZLp7TAL8l?usp=sharing) |
-| 13 — Arduino 13 | [▶️ Ver video](https://drive.google.com/drive/folders/1PZON3fq6U52o09Jvimv5RmKZLp7TAL8l?usp=sharing) |
-| 14 — Arduino 14 | [▶️ Ver video](https://drive.google.com/drive/folders/1PZON3fq6U52o09Jvimv5RmKZLp7TAL8l?usp=sharing) |
-| 15 — Arduino 15 | [▶️ Ver video](https://drive.google.com/drive/folders/1PZON3fq6U52o09Jvimv5RmKZLp7TAL8l?usp=sharing) |
-| 16 — Arduino 16 | [▶️ Ver video](https://drive.google.com/drive/folders/1PZON3fq6U52o09Jvimv5RmKZLp7TAL8l?usp=sharing) |
+| 01 — Arduino 1 | [▶️ Ver video](https://www.youtube.com/watch?v=b2AUoM6FkS0) |
+| 02 — Arduino 2 | [▶️ Ver video](https://www.youtube.com/watch?v=XdyXiU7rDqY) |
+| 03 — Arduino 3 | [▶️ Ver video](https://www.youtube.com/watch?v=DlEZh_WnKcU) |
+| 04 — Arduino 4 | [▶️ Ver video](https://www.youtube.com/watch?v=V2cscqv3VbU) |
+| 05 — Arduino 5 | [▶️ Ver video](https://www.youtube.com/watch?v=jv7Ev1Byl1w) |
+| 06 — Arduino 6 | [▶️ Ver video](https://www.youtube.com/watch?v=PLuUSVUjaHk) |
+| 07 — Arduino 7 | [▶️ Ver video](https://www.youtube.com/watch?v=moYpMHzGU_g) |
+| 08 — Arduino 8 | [▶️ Ver video](https://www.youtube.com/watch?v=WWrpnrMtXHs) |
+| 09 — Arduino 9 | [▶️ Ver video](https://www.youtube.com/watch?v=qXWRmRftuIQ) |
+| 10 — Arduino 10 | [▶️ Ver video](https://www.youtube.com/watch?v=T3hzDTyKJ24) |
+| 11 — Arduino 11 | [▶️ Ver video](https://www.youtube.com/watch?v=TabCqq8M2CU) |
+| 12 — Arduino 12 | [▶️ Ver video](https://www.youtube.com/watch?v=AFB-vfmKFjY) |
+| 13 — Arduino 13 | [▶️ Ver video](https://www.youtube.com/watch?v=qQFGd2Q0RAA) |
+| 14 — Arduino 14 | [▶️ Ver video](https://www.youtube.com/watch?v=pdWQZoPJzDA) |
+| 15 — Arduino 15 | [▶️ Ver video](https://www.youtube.com/watch?v=LUsamHp4R0k) |
+| 16 — Arduino 16 | [▶️ Ver video](https://www.youtube.com/watch?v=OMg4b4jJUrE) |
 
 
 ## Imágenes y códigos de las prácticas
@@ -548,9 +548,6 @@ void loop()
 }
 ```
 
-## Carpeta de evidencias
-
-[🎬 Abrir carpeta de videos de Arduino](https://drive.google.com/drive/folders/1PZON3fq6U52o09Jvimv5RmKZLp7TAL8l?usp=sharing)
 
 # Conclusión
 
