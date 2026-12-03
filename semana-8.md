@@ -18,6 +18,11 @@ El objetivo fue construir y poner en funcionamiento una máquina CNC cartesiana 
 
 La actividad se realizó tomando como referencia el **manual de CNC del profesor**, que describe la misma arquitectura de plotter cartesiano. El trabajo del equipo consistió en ensamblar la máquina, integrar sus componentes, realizar pruebas de movimiento y ajustar el programa hasta obtener el trazado de un cuadrado.
 
+<figure class="cnc-wide-figure">
+  <img src="{{ '/assets/img/semana-8/01-laboratorio-y-contexto.jpg' | relative_url }}" alt="Área de laboratorio donde se desarrolló el montaje de la CNC" loading="lazy">
+  <figcaption><strong>Contexto de la práctica.</strong><br>El montaje y las pruebas se realizaron en el espacio de trabajo del laboratorio, utilizando las herramientas y los equipos disponibles para construir y revisar el plotter CNC.</figcaption>
+</figure>
+
 <div class="cnc-reference">
   <strong>Documento de referencia</strong><br>
   <a href="https://hubergiron.github.io/cnc/" target="_blank" rel="noopener">Manual CNC del profesor · CNC Plotter</a>
