@@ -88,249 +88,108 @@ Botón normalmente abierto utilizado como entrada digital para enviar una señal
 
 Realicé **16 prácticas de Arduino**, documentadas mediante videos individuales de YouTube. Cada práctica cuenta con su enlace directo para consultar la demostración.
 
-## Videos de las prácticas
+## Fotografías de las prácticas
 
-Ahora puedes reproducir cada demostración directamente desde esta página, sin salir del portafolio. Selecciona el botón de reproducción del video que quieras consultar.
+En esta sección se muestran las fotografías de los circuitos y actividades realizadas durante las 16 prácticas. Las imágenes están organizadas en el mismo orden de las prácticas.
 
 <style>
-.arduino-video-grid {
+.arduino-photo-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 22px;
+  gap: 20px;
   margin: 24px 0 36px;
 }
-.arduino-video-card {
+.arduino-photo-card {
   min-width: 0;
   overflow: hidden;
   border: 1px solid #d8dee8;
   border-radius: 14px;
   background: var(--body-background-color, #fff);
-  color: var(--body-text-color, #333);
   box-shadow: 0 3px 12px rgba(0,0,0,.08);
 }
-.arduino-evidence-pair {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 10px;
-  padding: 10px;
-  align-items: stretch;
-}
-.arduino-video-frame, .arduino-photo-frame {
-  min-width: 0;
-  aspect-ratio: 4 / 3;
-  overflow: hidden;
-  border-radius: 9px;
-  background: #111;
-}
-.arduino-video-frame { position: relative; }
-.arduino-video-frame iframe {
-  position: absolute;
-  inset: 0;
+.arduino-photo-card img {
+  display: block;
   width: 100%;
-  height: 100%;
-  border: 0;
-}
-.arduino-photo-frame {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: #f2f4f7;
-}
-.arduino-photo-frame img {
-  width: 100%;
-  height: 100%;
+  height: 280px;
   object-fit: contain;
+  background: #f3f4f6;
 }
-.arduino-video-title {
-  padding: 10px 14px 14px;
-  font-size: 1.05rem;
+.arduino-photo-title {
+  padding: 12px 14px;
+  font-size: 1.02rem;
   font-weight: 650;
+  color: var(--body-text-color, #333);
 }
-@media (max-width: 700px) {
-  .arduino-video-grid { grid-template-columns: 1fr; gap: 16px; }
-}
-@media (max-width: 420px) {
-  .arduino-evidence-pair { grid-template-columns: 1fr; }
-  .arduino-video-frame, .arduino-photo-frame { aspect-ratio: 16 / 10; }
+@media (max-width: 600px) {
+  .arduino-photo-grid { grid-template-columns: 1fr; gap: 16px; }
+  .arduino-photo-card img { height: auto; max-height: 420px; }
 }
 </style>
 
-<div class="arduino-video-grid">
-  <div class="arduino-video-card">
-    <div class="arduino-evidence-pair">
-      <div class="arduino-video-frame">
-        <iframe src="https://www.youtube-nocookie.com/embed/b2AUoM6FkS0" title="Video de la práctica Arduino 1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-      </div>
-      <div class="arduino-photo-frame">
-        <img src="{{ '/de2da04d-94ba-4737-b202-2b2beae7fd45.jpg' | relative_url }}" alt="Fotografía real del circuito Arduino de la práctica 1" loading="lazy">
-      </div>
-    </div>
-    <div class="arduino-video-title">Arduino 1 · Video y circuito</div>
+<div class="arduino-photo-grid">
+  <div class="arduino-photo-card">
+    <img src="{{ '/de2da04d-94ba-4737-b202-2b2beae7fd45.jpg' | relative_url }}" alt="Fotografía de la práctica Arduino 01" loading="lazy">
+    <div class="arduino-photo-title">Práctica 01 — Arduino 1</div>
   </div>
-  <div class="arduino-video-card">
-    <div class="arduino-evidence-pair">
-      <div class="arduino-video-frame">
-        <iframe src="https://www.youtube-nocookie.com/embed/XdyXiU7rDqY" title="Video de la práctica Arduino 2" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-      </div>
-      <div class="arduino-photo-frame">
-        <img src="{{ '/6b67f288-bd5a-47b6-a158-695ba8e39dfa.jpg' | relative_url }}" alt="Fotografía real del circuito Arduino de la práctica 2" loading="lazy">
-      </div>
-    </div>
-    <div class="arduino-video-title">Arduino 2 · Video y circuito</div>
+  <div class="arduino-photo-card">
+    <img src="{{ '/6b67f288-bd5a-47b6-a158-695ba8e39dfa.jpg' | relative_url }}" alt="Fotografía de la práctica Arduino 02" loading="lazy">
+    <div class="arduino-photo-title">Práctica 02 — Arduino 2</div>
   </div>
-  <div class="arduino-video-card">
-    <div class="arduino-evidence-pair">
-      <div class="arduino-video-frame">
-        <iframe src="https://www.youtube-nocookie.com/embed/DlEZh_WnKcU" title="Video de la práctica Arduino 3" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-      </div>
-      <div class="arduino-photo-frame">
-        <img src="{{ '/44a16805-53a2-41ae-904b-d7ff6e51088a.jpg' | relative_url }}" alt="Fotografía real del circuito Arduino de la práctica 3" loading="lazy">
-      </div>
-    </div>
-    <div class="arduino-video-title">Arduino 3 · Video y circuito</div>
+  <div class="arduino-photo-card">
+    <img src="{{ '/44a16805-53a2-41ae-904b-d7ff6e51088a.jpg' | relative_url }}" alt="Fotografía de la práctica Arduino 03" loading="lazy">
+    <div class="arduino-photo-title">Práctica 03 — Arduino 3</div>
   </div>
-  <div class="arduino-video-card">
-    <div class="arduino-evidence-pair">
-      <div class="arduino-video-frame">
-        <iframe src="https://www.youtube-nocookie.com/embed/V2cscqv3VbU" title="Video de la práctica Arduino 4" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-      </div>
-      <div class="arduino-photo-frame">
-        <img src="{{ '/6392cf56-16ae-4bdc-95a0-54894ebf9296.jpg' | relative_url }}" alt="Fotografía real del circuito Arduino de la práctica 4" loading="lazy">
-      </div>
-    </div>
-    <div class="arduino-video-title">Arduino 4 · Video y circuito</div>
+  <div class="arduino-photo-card">
+    <img src="{{ '/6392cf56-16ae-4bdc-95a0-54894ebf9296.jpg' | relative_url }}" alt="Fotografía de la práctica Arduino 04" loading="lazy">
+    <div class="arduino-photo-title">Práctica 04 — Arduino 4</div>
   </div>
-  <div class="arduino-video-card">
-    <div class="arduino-evidence-pair">
-      <div class="arduino-video-frame">
-        <iframe src="https://www.youtube-nocookie.com/embed/jv7Ev1Byl1w" title="Video de la práctica Arduino 5" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-      </div>
-      <div class="arduino-photo-frame">
-        <img src="{{ '/bd106094-6829-45e1-bda4-257c451fb783.jpg' | relative_url }}" alt="Fotografía real del circuito Arduino de la práctica 5" loading="lazy">
-      </div>
-    </div>
-    <div class="arduino-video-title">Arduino 5 · Video y circuito</div>
+  <div class="arduino-photo-card">
+    <img src="{{ '/bd106094-6829-45e1-bda4-257c451fb783.jpg' | relative_url }}" alt="Fotografía de la práctica Arduino 05" loading="lazy">
+    <div class="arduino-photo-title">Práctica 05 — Arduino 5</div>
   </div>
-  <div class="arduino-video-card">
-    <div class="arduino-evidence-pair">
-      <div class="arduino-video-frame">
-        <iframe src="https://www.youtube-nocookie.com/embed/PLuUSVUjaHk" title="Video de la práctica Arduino 6" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-      </div>
-      <div class="arduino-photo-frame">
-        <img src="{{ '/bcd09f01-60a4-46f5-9b85-f9d6e400e6cf.jpg' | relative_url }}" alt="Fotografía real del circuito Arduino de la práctica 6" loading="lazy">
-      </div>
-    </div>
-    <div class="arduino-video-title">Arduino 6 · Video y circuito</div>
+  <div class="arduino-photo-card">
+    <img src="{{ '/bcd09f01-60a4-46f5-9b85-f9d6e400e6cf.jpg' | relative_url }}" alt="Fotografía de la práctica Arduino 06" loading="lazy">
+    <div class="arduino-photo-title">Práctica 06 — Arduino 6</div>
   </div>
-  <div class="arduino-video-card">
-    <div class="arduino-evidence-pair">
-      <div class="arduino-video-frame">
-        <iframe src="https://www.youtube-nocookie.com/embed/moYpMHzGU_g" title="Video de la práctica Arduino 7" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-      </div>
-      <div class="arduino-photo-frame">
-        <img src="{{ '/7e5cb917-e8c5-43af-bdd5-fc0baec77e4c.jpg' | relative_url }}" alt="Fotografía real del circuito Arduino de la práctica 7" loading="lazy">
-      </div>
-    </div>
-    <div class="arduino-video-title">Arduino 7 · Video y circuito</div>
+  <div class="arduino-photo-card">
+    <img src="{{ '/7e5cb917-e8c5-43af-bdd5-fc0baec77e4c.jpg' | relative_url }}" alt="Fotografía de la práctica Arduino 07" loading="lazy">
+    <div class="arduino-photo-title">Práctica 07 — Arduino 7</div>
   </div>
-  <div class="arduino-video-card">
-    <div class="arduino-evidence-pair">
-      <div class="arduino-video-frame">
-        <iframe src="https://www.youtube-nocookie.com/embed/WWrpnrMtXHs" title="Video de la práctica Arduino 8" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-      </div>
-      <div class="arduino-photo-frame">
-        <img src="{{ '/7db3fbda-ce39-4668-8ce8-2a46087996cd.jpg' | relative_url }}" alt="Fotografía real del circuito Arduino de la práctica 8" loading="lazy">
-      </div>
-    </div>
-    <div class="arduino-video-title">Arduino 8 · Video y circuito</div>
+  <div class="arduino-photo-card">
+    <img src="{{ '/7db3fbda-ce39-4668-8ce8-2a46087996cd.jpg' | relative_url }}" alt="Fotografía de la práctica Arduino 08" loading="lazy">
+    <div class="arduino-photo-title">Práctica 08 — Arduino 8</div>
   </div>
-  <div class="arduino-video-card">
-    <div class="arduino-evidence-pair">
-      <div class="arduino-video-frame">
-        <iframe src="https://www.youtube-nocookie.com/embed/qXWRmRftuIQ" title="Video de la práctica Arduino 9" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-      </div>
-      <div class="arduino-photo-frame">
-        <img src="{{ '/43eb4017-a823-4c22-8c53-c55e98d4a006.jpg' | relative_url }}" alt="Fotografía real del circuito Arduino de la práctica 9" loading="lazy">
-      </div>
-    </div>
-    <div class="arduino-video-title">Arduino 9 · Video y circuito</div>
+  <div class="arduino-photo-card">
+    <img src="{{ '/43eb4017-a823-4c22-8c53-c55e98d4a006.jpg' | relative_url }}" alt="Fotografía de la práctica Arduino 09" loading="lazy">
+    <div class="arduino-photo-title">Práctica 09 — Arduino 9</div>
   </div>
-  <div class="arduino-video-card">
-    <div class="arduino-evidence-pair">
-      <div class="arduino-video-frame">
-        <iframe src="https://www.youtube-nocookie.com/embed/T3hzDTyKJ24" title="Video de la práctica Arduino 10" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-      </div>
-      <div class="arduino-photo-frame">
-        <img src="{{ '/616a71a7-4e19-4d23-b4a2-78e14064bd7b.jpg' | relative_url }}" alt="Fotografía real del circuito Arduino de la práctica 10" loading="lazy">
-      </div>
-    </div>
-    <div class="arduino-video-title">Arduino 10 · Video y circuito</div>
+  <div class="arduino-photo-card">
+    <img src="{{ '/616a71a7-4e19-4d23-b4a2-78e14064bd7b.jpg' | relative_url }}" alt="Fotografía de la práctica Arduino 10" loading="lazy">
+    <div class="arduino-photo-title">Práctica 10 — Arduino 10</div>
   </div>
-  <div class="arduino-video-card">
-    <div class="arduino-evidence-pair">
-      <div class="arduino-video-frame">
-        <iframe src="https://www.youtube-nocookie.com/embed/TabCqq8M2CU" title="Video de la práctica Arduino 11" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-      </div>
-      <div class="arduino-photo-frame">
-        <img src="{{ '/1462322d-aed4-4dd2-a751-a51d18b5644c.jpg' | relative_url }}" alt="Fotografía real del circuito Arduino de la práctica 11" loading="lazy">
-      </div>
-    </div>
-    <div class="arduino-video-title">Arduino 11 · Video y circuito</div>
+  <div class="arduino-photo-card">
+    <img src="{{ '/1462322d-aed4-4dd2-a751-a51d18b5644c.jpg' | relative_url }}" alt="Fotografía de la práctica Arduino 11" loading="lazy">
+    <div class="arduino-photo-title">Práctica 11 — Arduino 11</div>
   </div>
-  <div class="arduino-video-card">
-    <div class="arduino-evidence-pair">
-      <div class="arduino-video-frame">
-        <iframe src="https://www.youtube-nocookie.com/embed/AFB-vfmKFjY" title="Video de la práctica Arduino 12" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-      </div>
-      <div class="arduino-photo-frame">
-        <img src="{{ '/ef67cb1a-5e2d-42f0-bc38-898e132a7aff.jpg' | relative_url }}" alt="Fotografía real del circuito Arduino de la práctica 12" loading="lazy">
-      </div>
-    </div>
-    <div class="arduino-video-title">Arduino 12 · Video y circuito</div>
+  <div class="arduino-photo-card">
+    <img src="{{ '/ef67cb1a-5e2d-42f0-bc38-898e132a7aff.jpg' | relative_url }}" alt="Fotografía de la práctica Arduino 12" loading="lazy">
+    <div class="arduino-photo-title">Práctica 12 — Arduino 12</div>
   </div>
-  <div class="arduino-video-card">
-    <div class="arduino-evidence-pair">
-      <div class="arduino-video-frame">
-        <iframe src="https://www.youtube-nocookie.com/embed/qQFGd2Q0RAA" title="Video de la práctica Arduino 13" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-      </div>
-      <div class="arduino-photo-frame">
-        <img src="{{ '/4f5abf6b-9c53-4cd9-a1cc-484ac9699788.jpg' | relative_url }}" alt="Fotografía real del circuito Arduino de la práctica 13" loading="lazy">
-      </div>
-    </div>
-    <div class="arduino-video-title">Arduino 13 · Video y circuito</div>
+  <div class="arduino-photo-card">
+    <img src="{{ '/4f5abf6b-9c53-4cd9-a1cc-484ac9699788.jpg' | relative_url }}" alt="Fotografía de la práctica Arduino 13" loading="lazy">
+    <div class="arduino-photo-title">Práctica 13 — Arduino 13</div>
   </div>
-  <div class="arduino-video-card">
-    <div class="arduino-evidence-pair">
-      <div class="arduino-video-frame">
-        <iframe src="https://www.youtube-nocookie.com/embed/pdWQZoPJzDA" title="Video de la práctica Arduino 14" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-      </div>
-      <div class="arduino-photo-frame">
-        <img src="{{ '/89d35989-5294-485a-a927-1054f9d2c010.jpg' | relative_url }}" alt="Fotografía real del circuito Arduino de la práctica 14" loading="lazy">
-      </div>
-    </div>
-    <div class="arduino-video-title">Arduino 14 · Video y circuito</div>
+  <div class="arduino-photo-card">
+    <img src="{{ '/89d35989-5294-485a-a927-1054f9d2c010.jpg' | relative_url }}" alt="Fotografía de la práctica Arduino 14" loading="lazy">
+    <div class="arduino-photo-title">Práctica 14 — Arduino 14</div>
   </div>
-  <div class="arduino-video-card">
-    <div class="arduino-evidence-pair">
-      <div class="arduino-video-frame">
-        <iframe src="https://www.youtube-nocookie.com/embed/LUsamHp4R0k" title="Video de la práctica Arduino 15" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-      </div>
-      <div class="arduino-photo-frame">
-        <img src="{{ '/91296962-055c-4520-bfe5-b2e49564fce1.jpg' | relative_url }}" alt="Fotografía real del circuito Arduino de la práctica 15" loading="lazy">
-      </div>
-    </div>
-    <div class="arduino-video-title">Arduino 15 · Video y circuito</div>
+  <div class="arduino-photo-card">
+    <img src="{{ '/91296962-055c-4520-bfe5-b2e49564fce1.jpg' | relative_url }}" alt="Fotografía de la práctica Arduino 15" loading="lazy">
+    <div class="arduino-photo-title">Práctica 15 — Arduino 15</div>
   </div>
-  <div class="arduino-video-card">
-    <div class="arduino-evidence-pair">
-      <div class="arduino-video-frame">
-        <iframe src="https://www.youtube-nocookie.com/embed/OMg4b4jJUrE" title="Video de la práctica Arduino 16" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-      </div>
-      <div class="arduino-photo-frame">
-        <img src="{{ '/59d690df-2821-4a4d-88a9-a7c468bf0b80.jpg' | relative_url }}" alt="Fotografía real del circuito Arduino de la práctica 16" loading="lazy">
-      </div>
-    </div>
-    <div class="arduino-video-title">Arduino 16 · Video y circuito</div>
+  <div class="arduino-photo-card">
+    <img src="{{ '/59d690df-2821-4a4d-88a9-a7c468bf0b80.jpg' | relative_url }}" alt="Fotografía de la práctica Arduino 16" loading="lazy">
+    <div class="arduino-photo-title">Práctica 16 — Arduino 16</div>
   </div>
 </div>
 
