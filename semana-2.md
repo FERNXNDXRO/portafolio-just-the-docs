@@ -96,7 +96,7 @@ Realicé **16 prácticas de Arduino**, documentadas mediante videos individuales
   <div style="aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:#111;">
     <iframe src="https://www.youtube-nocookie.com/embed/b2AUoM6FkS0" title="Video de la práctica Arduino 1" loading="lazy" style="width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
-  <img src="{{ '/de2da04d-94ba-4737-b202-2b2beae7fd45.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 01" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
+  <img src="{{ '/59d690df-2821-4a4d-88a9-a7c468bf0b80.jpg.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 01" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
 </div>
 
 ```cpp
@@ -122,7 +122,7 @@ void loop()
   <div style="aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:#111;">
     <iframe src="https://www.youtube-nocookie.com/embed/XdyXiU7rDqY" title="Video de la práctica Arduino 2" loading="lazy" style="width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
-  <img src="{{ '/6b67f288-bd5a-47b6-a158-695ba8e39dfa.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 02" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
+  <img src="{{ '/91296962-055c-4520-bfe5-b2e49564fce1.jpg.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 02" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
 </div>
 
 ```cpp
@@ -145,7 +145,7 @@ void loop()
   <div style="aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:#111;">
     <iframe src="https://www.youtube-nocookie.com/embed/DlEZh_WnKcU" title="Video de la práctica Arduino 3" loading="lazy" style="width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
-  <img src="{{ '/44a16805-53a2-41ae-904b-d7ff6e51088a.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 03" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
+  <img src="{{ '/89d35989-5294-485a-a927-1054f9d2c010.jpg.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 03" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
 </div>
 
 ```cpp
@@ -168,7 +168,7 @@ void loop()
   <div style="aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:#111;">
     <iframe src="https://www.youtube-nocookie.com/embed/V2cscqv3VbU" title="Video de la práctica Arduino 4" loading="lazy" style="width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
-  <img src="{{ '/6392cf56-16ae-4bdc-95a0-54894ebf9296.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 04" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
+  <img src="{{ '/4f5abf6b-9c53-4cd9-a1cc-484ac9699788.jpg.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 04" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
 </div>
 
 ```cpp
@@ -194,7 +194,7 @@ void loop()
   <div style="aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:#111;">
     <iframe src="https://www.youtube-nocookie.com/embed/jv7Ev1Byl1w" title="Video de la práctica Arduino 5" loading="lazy" style="width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
-  <img src="{{ '/bd106094-6829-45e1-bda4-257c451fb783.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 05" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
+  <img src="{{ '/ef67cb1a-5e2d-42f0-bc38-898e132a7aff.jpg.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 05" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
 </div>
 
 ```cpp
@@ -220,7 +220,7 @@ void loop()
   <div style="aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:#111;">
     <iframe src="https://www.youtube-nocookie.com/embed/PLuUSVUjaHk" title="Video de la práctica Arduino 6" loading="lazy" style="width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
-  <img src="{{ '/bcd09f01-60a4-46f5-9b85-f9d6e400e6cf.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 06" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
+  <img src="{{ '/1462322d-aed4-4dd2-a751-a51d18b5644c.jpg.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 06" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
 </div>
 
 ```cpp
@@ -246,7 +246,7 @@ void loop()
   <div style="aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:#111;">
     <iframe src="https://www.youtube-nocookie.com/embed/moYpMHzGU_g" title="Video de la práctica Arduino 7" loading="lazy" style="width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
-  <img src="{{ '/7e5cb917-e8c5-43af-bdd5-fc0baec77e4c.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 07" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
+  <img src="{{ '/616a71a7-4e19-4d23-b4a2-78e14064bd7b.jpg.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 07" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
 </div>
 
 ```cpp
@@ -277,7 +277,7 @@ void loop()
   <div style="aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:#111;">
     <iframe src="https://www.youtube-nocookie.com/embed/WWrpnrMtXHs" title="Video de la práctica Arduino 8" loading="lazy" style="width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
-  <img src="{{ '/7db3fbda-ce39-4668-8ce8-2a46087996cd.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 08" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
+  <img src="{{ '/43eb4017-a823-4c22-8c53-c55e98d4a006.jpg.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 08" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
 </div>
 
 ```cpp
@@ -303,7 +303,7 @@ void loop()
   <div style="aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:#111;">
     <iframe src="https://www.youtube-nocookie.com/embed/qXWRmRftuIQ" title="Video de la práctica Arduino 9" loading="lazy" style="width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
-  <img src="{{ '/43eb4017-a823-4c22-8c53-c55e98d4a006.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 09" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
+  <img src="{{ '/7db3fbda-ce39-4668-8ce8-2a46087996cd.jpg.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 09" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
 </div>
 
 ```cpp
@@ -341,7 +341,7 @@ void loop()
   <div style="aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:#111;">
     <iframe src="https://www.youtube-nocookie.com/embed/T3hzDTyKJ24" title="Video de la práctica Arduino 10" loading="lazy" style="width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
-  <img src="{{ '/616a71a7-4e19-4d23-b4a2-78e14064bd7b.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 10" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
+  <img src="{{ '/7e5cb917-e8c5-43af-bdd5-fc0baec77e4c.jpg.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 10" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
 </div>
 
 ```cpp
@@ -403,7 +403,7 @@ void loop()
   <div style="aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:#111;">
     <iframe src="https://www.youtube-nocookie.com/embed/TabCqq8M2CU" title="Video de la práctica Arduino 11" loading="lazy" style="width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
-  <img src="{{ '/1462322d-aed4-4dd2-a751-a51d18b5644c.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 11" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
+  <img src="{{ '/bcd09f01-60a4-46f5-9b85-f9d6e400e6cf.jpg.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 11" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
 </div>
 
 ```cpp
@@ -429,7 +429,7 @@ void loop()
   <div style="aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:#111;">
     <iframe src="https://www.youtube-nocookie.com/embed/AFB-vfmKFjY" title="Video de la práctica Arduino 12" loading="lazy" style="width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
-  <img src="{{ '/ef67cb1a-5e2d-42f0-bc38-898e132a7aff.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 12" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
+  <img src="{{ '/bd106094-6829-45e1-bda4-257c451fb783.jpg.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 12" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
 </div>
 
 ```cpp
@@ -459,7 +459,7 @@ void loop()
   <div style="aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:#111;">
     <iframe src="https://www.youtube-nocookie.com/embed/qQFGd2Q0RAA" title="Video de la práctica Arduino 13" loading="lazy" style="width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
-  <img src="{{ '/4f5abf6b-9c53-4cd9-a1cc-484ac9699788.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 13" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
+  <img src="{{ '/6392cf56-16ae-4bdc-95a0-54894ebf9296.jpg.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 13" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
 </div>
 
 ```cpp
@@ -493,7 +493,7 @@ void loop()
   <div style="aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:#111;">
     <iframe src="https://www.youtube-nocookie.com/embed/pdWQZoPJzDA" title="Video de la práctica Arduino 14" loading="lazy" style="width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
-  <img src="{{ '/89d35989-5294-485a-a927-1054f9d2c010.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 14" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
+  <img src="{{ '/44a16805-53a2-41ae-904b-d7ff6e51088a.jpg.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 14" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
 </div>
 
 ```cpp
@@ -538,7 +538,7 @@ void loop()
   <div style="aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:#111;">
     <iframe src="https://www.youtube-nocookie.com/embed/LUsamHp4R0k" title="Video de la práctica Arduino 15" loading="lazy" style="width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
-  <img src="{{ '/91296962-055c-4520-bfe5-b2e49564fce1.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 15" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
+  <img src="{{ '/6b67f288-bd5a-47b6-a158-695ba8e39dfa.jpg.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 15" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
 </div>
 
 ```cpp
@@ -575,7 +575,7 @@ void loop()
   <div style="aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:#111;">
     <iframe src="https://www.youtube-nocookie.com/embed/OMg4b4jJUrE" title="Video de la práctica Arduino 16" loading="lazy" style="width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
-  <img src="{{ '/59d690df-2821-4a4d-88a9-a7c468bf0b80.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 16" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
+  <img src="{{ '/de2da04d-94ba-4737-b202-2b2beae7fd45.jpg.jpg' | relative_url }}" alt="Fotografía real del circuito de la práctica 16" loading="lazy" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0 auto;border-radius:10px;">
 </div>
 
 ```cpp
