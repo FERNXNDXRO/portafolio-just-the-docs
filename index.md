@@ -16,7 +16,7 @@ nav_order: 1
     </div>
   </div>
   <div class="home-hero-photo">
-    <img src="{{ '/assets/img/irving-profile.webp' | relative_url }}" alt="Retrato de Irving Fernando Rodríguez Ortega">
+    <img src="{{ '/assets/img/irving-profile-final.jpg' | relative_url }}" alt="Retrato de Irving Fernando Rodríguez Ortega">
   </div>
 </div>
 

@@ -296,3 +296,64 @@ footer.site-footer{display:none!important}
   .home-button, .home-project-card { transition: none; }
   .home-button:hover, .home-project-card:hover { transform: none; }
 }
+
+
+/* Ajustes finales de retrato y portada: imagen completa y nombre visible */
+.home-hero {
+  grid-template-columns: minmax(0, 1fr) 205px;
+  gap: 1.5rem;
+}
+.home-hero-copy { min-width: 0; }
+.home-hero h1 {
+  display: block !important;
+  max-width: 100%;
+  margin: .7rem 0 .65rem !important;
+  padding: 0 !important;
+  border: 0 !important;
+  color: #fff !important;
+  font-size: clamp(1.75rem, 3vw, 2.25rem) !important;
+  line-height: 1.15 !important;
+  letter-spacing: -.025em !important;
+  overflow-wrap: break-word;
+  word-break: normal;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+.home-hero-photo {
+  justify-self: center;
+  align-self: center;
+  width: 100%;
+  max-width: 205px;
+  padding: .4rem;
+}
+.home-hero-photo img {
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: auto !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+  margin: 0 !important;
+  border-radius: 10px !important;
+}
+.profile-card .profile-photo img {
+  width: 220px !important;
+  height: auto !important;
+  aspect-ratio: auto !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+}
+@media(max-width:760px) {
+  .home-hero { grid-template-columns: minmax(0, 1fr); }
+  .home-hero-photo {
+    grid-row: 1;
+    justify-self: center;
+    width: 160px;
+    max-width: 160px;
+  }
+  .home-hero-copy { text-align: center; }
+  .home-hero h1 {
+    font-size: clamp(1.8rem, 7vw, 2.25rem) !important;
+    overflow-wrap: anywhere;
+  }
+}

@@ -10,7 +10,7 @@ nav_order: 2
 
 <div class="profile-card">
   <div class="profile-photo">
-    <img src="{{ '/assets/img/irving-profile.webp' | relative_url }}" alt="Retrato en blanco y negro de Irving Fernando Rodríguez Ortega con traje formal">
+    <img src="{{ '/assets/img/irving-profile-final.jpg' | relative_url }}" alt="Retrato en blanco y negro de Irving Fernando Rodríguez Ortega con traje formal">
   </div>
   <div class="profile-intro">
     <p><strong>Ingeniería Mecatrónica y Sistemas Ciberfísicos · IBERO</strong></p>
