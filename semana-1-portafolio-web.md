@@ -1,10 +1,10 @@
 ---
 layout: default
-title: "Semana 1: Portafolio web"
+title: "Portafolio web"
 nav_order: 3
 ---
 
-# Semana 1: Portafolio web
+# Portafolio web
 
 ## Introducción
 

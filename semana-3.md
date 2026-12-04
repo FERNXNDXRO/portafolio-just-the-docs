@@ -1,10 +1,10 @@
 ---
 layout: default
-title: "Semana 3: Diseño de un cubo de PPF"
+title: "Diseño de un cubo de PPF"
 nav_order: 5
 ---
 
-# Semana 3: Diseño de un cubo de PPF
+# Diseño de un cubo de PPF
 
 Durante esta semana diseñamos y fabricamos una caja cúbica de **50 × 50 mm** con MDF de **3 mm** de grosor. Modelamos las piezas en 2D, las preparamos para corte láser y armamos el cubo con las piezas obtenidas.
 

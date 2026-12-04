@@ -1,10 +1,10 @@
 ---
 layout: default
-title: Semana 8 - CNC
+title: "CNC · Proyecto final"
 nav_order: 10
 ---
 
-# Semana 8 · Construcción y puesta en marcha de una CNC
+# CNC · Proyecto final
 
 <div class="cnc-hero">
   <div class="cnc-kicker">PRÁCTICA DE FABRICACIÓN DIGITAL</div>

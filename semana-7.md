@@ -1,10 +1,10 @@
 ---
 layout: default
-title: Semana 7 - Impresiones 3D
+title: "Impresiones 3D"
 nav_order: 9
 ---
 
-# Semana 7 · Impresiones 3D
+# Impresiones 3D
 
 En esta práctica se exploró el proceso de diseño, preparación e impresión de modelos tridimensionales. El trabajo reunió la personalización de una pieza, la comparación de dos impresiones de dragones articulados realizadas en impresoras diferentes y el desarrollo de un modelo pequeño con apoyo de inteligencia artificial.
 

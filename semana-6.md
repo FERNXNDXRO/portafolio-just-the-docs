@@ -1,10 +1,10 @@
 ---
 layout: default
-title: "Semana 6: Ingeniería de prompting"
+title: "Ingeniería de prompting y videojuego"
 nav_order: 8
 ---
 
-# Semana 6: Ingeniería de prompting y videojuego
+# Ingeniería de prompting y videojuego
 
 ## Reto del profesor
 

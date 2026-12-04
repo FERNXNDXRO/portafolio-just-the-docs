@@ -1,10 +1,10 @@
 ---
 layout: default
-title: "Semana 4: Diseño del brazo robot"
+title: "Diseño del brazo robot"
 nav_order: 6
 ---
 
-# Semana 4: Diseño del brazo robot
+# Diseño del brazo robot
 
 En este proyecto de medio semestre, realizado en pareja, diseñamos un brazo robot de **tres grados de libertad y una pinza**. El diseño se preparó para fabricar la estructura con corte láser en MDF de **3 mm**. Para el proyecto se utilizaron cuatro servomotores SG90, dentro del rango de cuatro a seis motores indicado por el profesor.
 

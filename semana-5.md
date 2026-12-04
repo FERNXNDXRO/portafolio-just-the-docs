@@ -1,10 +1,10 @@
 ---
 layout: default
-title: "Semana 5: Ensamble y control del brazo robot"
+title: "Ensamble y control del brazo robot"
 nav_order: 7
 ---
 
-# Semana 5: Ensamble y control del brazo robot
+# Ensamble y control del brazo robot
 
 En esta semana ensamblamos el brazo de MDF y conectamos sus cuatro servomotores SG90 al Arduino. Cada potenciómetro controla un servo: al girarlo, cambia el ángulo del motor correspondiente.
 
