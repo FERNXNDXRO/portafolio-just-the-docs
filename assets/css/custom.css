@@ -27,7 +27,7 @@ footer.site-footer{display:none!important}
 @media(max-width:700px){.profile-card{flex-direction:column;text-align:center}.profile-photo{flex-basis:auto}}
 
 
-/* Retrato vertical actualizado en Acerca de mí */
+/* Fotografía de perfil actualizada: conserva el encuadre original */
 .profile-card .profile-photo {
   flex: 0 0 220px;
   width: 220px;
@@ -35,8 +35,9 @@ footer.site-footer{display:none!important}
 .profile-card .profile-photo img {
   display: block;
   width: 220px;
-  height: 391px;
-  object-fit: cover;
+  height: auto;
+  aspect-ratio: 473 / 520;
+  object-fit: contain;
   object-position: center;
   border: 0;
   border-radius: 15px !important;
@@ -50,6 +51,6 @@ footer.site-footer{display:none!important}
   .profile-card .profile-photo img {
     width: min(220px, 68vw);
     height: auto;
-    aspect-ratio: 9 / 16;
+    aspect-ratio: 473 / 520;
   }
 }
