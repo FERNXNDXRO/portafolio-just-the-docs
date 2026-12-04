@@ -12,6 +12,19 @@ nav_order: 10
   <p>Construcción de un plotter CNC cartesiano de tres ejes con motores paso a paso NEMA, control GRBL y programación mediante G-code.</p>
 </div>
 
+<div class="cnc-team">
+  <div class="cnc-team-heading">
+    <span class="cnc-team-label">TRABAJO COLABORATIVO</span>
+    <h3>Integrantes del equipo</h3>
+    <p>Práctica desarrollada en equipo por:</p>
+  </div>
+  <div class="cnc-team-members">
+    <div><span>01</span><strong>Emiliano Gutiérrez Ruiz</strong></div>
+    <div><span>02</span><strong>Diego Castro Benavides</strong></div>
+    <div><span>03</span><strong>Irving Fernando Rodriguez Ortega</strong></div>
+  </div>
+</div>
+
 ## 1. Objetivo de la práctica
 
 El objetivo fue construir y poner en funcionamiento una máquina CNC cartesiana de tres ejes capaz de desplazar una herramienta de dibujo de manera controlada. Para ello se integraron la estructura mecánica, los motores paso a paso NEMA, el sistema electrónico de control y el software encargado de enviar las instrucciones de movimiento.
@@ -212,6 +225,42 @@ Finalmente, el trazado del cuadrado confirmó el funcionamiento conjunto del sis
 ---
 
 <style>
+.cnc-team {
+  margin: -0.5rem 0 2rem;
+  padding: 1.15rem 1.35rem 1.25rem;
+  border: 1px solid var(--border-color, #d9e2ec);
+  border-radius: 14px;
+  background: var(--code-background-color, #f5f8fb);
+}
+.cnc-team-heading h3 { margin: .25rem 0; }
+.cnc-team-heading p { margin: .25rem 0 .85rem; opacity: .8; }
+.cnc-team-label {
+  color: #2c8caa;
+  font-size: .7rem;
+  font-weight: 800;
+  letter-spacing: .15em;
+}
+.cnc-team-members {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: .65rem;
+}
+.cnc-team-members div {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  padding: .7rem .8rem;
+  border: 1px solid var(--border-color, #d9e2ec);
+  border-radius: 9px;
+  background: var(--body-background-color, #fff);
+}
+.cnc-team-members span {
+  color: #2c8caa;
+  font-size: .78rem;
+  font-weight: 800;
+}
+.cnc-team-members strong { font-size: .9rem; }
+
 .cnc-hero {
   margin: 1.25rem 0 2rem;
   padding: 1.6rem 1.7rem;
