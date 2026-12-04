@@ -357,3 +357,20 @@ footer.site-footer{display:none!important}
     overflow-wrap: anywhere;
   }
 }
+
+
+/* Contraste reforzado para el nombre en la portada */
+#main-content .home-hero .home-hero-copy h1,
+.main-content .home-hero .home-hero-copy h1 {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  background: rgba(5, 20, 35, .42) !important;
+  display: inline-block !important;
+  max-width: 100%;
+  padding: .32rem .55rem !important;
+  border: 1px solid rgba(255,255,255,.24) !important;
+  border-radius: 9px;
+  text-shadow: 0 2px 8px rgba(0,0,0,.55) !important;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
