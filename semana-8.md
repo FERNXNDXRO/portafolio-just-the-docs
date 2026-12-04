@@ -242,24 +242,54 @@ Finalmente, el trazado del cuadrado confirmó el funcionamiento conjunto del sis
 }
 .cnc-team-members {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-  gap: .65rem;
+  grid-template-columns: repeat(3, minmax(0, 240px));
+  justify-content: center;
+  align-items: stretch;
+  gap: .85rem;
 }
 .cnc-team-members div {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: .7rem;
-  padding: .7rem .8rem;
+  justify-content: center;
+  gap: .5rem;
+  min-height: 112px;
+  padding: 1rem .85rem;
   border: 1px solid var(--border-color, #d9e2ec);
-  border-radius: 9px;
+  border-radius: 12px;
   background: var(--body-background-color, #fff);
+  text-align: center;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, .045);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.cnc-team-members div:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(15, 23, 42, .09);
 }
 .cnc-team-members span {
-  color: #2c8caa;
-  font-size: .78rem;
+  display: inline-grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 50%;
+  color: #fff;
+  background: #2c8caa;
+  font-size: .72rem;
   font-weight: 800;
 }
-.cnc-team-members strong { font-size: .9rem; }
+.cnc-team-members strong {
+  font-size: .92rem;
+  line-height: 1.35;
+  text-align: center;
+}
+@media (max-width: 760px) {
+  .cnc-team-members {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .cnc-team-members div {
+    min-height: 82px;
+  }
+}
 
 .cnc-hero {
   margin: 1.25rem 0 2rem;
