@@ -3,28 +3,47 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#2b1d2c">
-<title>Una sorpresa para ti 💌</title>
+<meta name="theme-color" content="#351d2b">
+<title>Para mi vida 💌</title>
 <style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:22px;background:radial-gradient(circle at top,#68435d,#211824 68%);font-family:Georgia,serif;color:#fff}.card{width:min(100%,430px);padding:30px 24px;border:1px solid #a87891;border-radius:25px;background:#302334ef;box-shadow:0 20px 60px #120d18aa;text-align:center}.eyebrow{letter-spacing:3px;color:#efb9d0;font:600 11px Arial,sans-serif}.envelope{font-size:64px;margin:22px 0 12px}h1{font-size:clamp(30px,8vw,40px);line-height:1.1;margin:10px 0 16px}p{font:16px/1.65 Arial,sans-serif;color:#eadde6}.btn{margin-top:18px;border:0;border-radius:30px;padding:15px 22px;background:#e9a9c4;color:#321e2c;font-weight:700;font-size:15px;cursor:pointer}.hidden{display:none}.reveal{margin-top:22px;padding:20px 16px;background:#4b3549;border-radius:18px;border:1px solid #805a76}.date{font-size:27px;color:#ffc6dc;font-weight:bold;margin:8px 0}.signature{color:#ffc6dc;font-style:italic;margin-top:18px}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:22px;background:radial-gradient(circle at 15% 10%,#80506a 0,#482b43 34%,#211824 78%);font-family:Georgia,serif;color:#fff}
+.card{width:min(100%,440px);padding:30px 24px;border:1px solid #bd8ca4;border-radius:26px;background:linear-gradient(145deg,#3b293aee,#281e2bee);box-shadow:0 22px 65px #120d18aa;text-align:center}
+.eyebrow{letter-spacing:3px;color:#f3bfd4;font:600 11px Arial,sans-serif}
+.envelope{font-size:68px;margin:22px 0 12px;filter:drop-shadow(0 8px 12px #160e18)}
+h1{font-size:clamp(32px,8vw,42px);line-height:1.1;margin:10px 0 16px;color:#ffe7f0}
+p{font:16px/1.7 Arial,sans-serif;color:#f0e2e9}
+.btn{margin-top:18px;border:1px solid #f4c6d9;border-radius:30px;padding:15px 23px;background:linear-gradient(135deg,#f4c2d6,#d98eae);color:#351d2b;font-weight:700;font-size:15px;cursor:pointer;box-shadow:0 8px 20px #170f1b66}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.hidden{display:none}
+.reveal{margin-top:23px;padding:21px 17px;background:#50374b;border-radius:18px;border:1px solid #a97891;animation:appear .55s ease}
+.date{font-size:26px;line-height:1.2;color:#ffd0e1;font-weight:bold;margin:12px 0}
+.signature{color:#ffc6dc;font-family:Georgia,serif;font-style:italic;margin-top:18px}
+.heart{color:#f5a9c8}
+@keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.reveal{animation:none}}
 </style>
 </head>
 <body>
 <main class="card">
-<div class="eyebrow">✦ UN AVISO ESPECIAL PARA TI ✦</div>
-<div class="envelope">💌</div>
-<h1>Tenemos algo pendiente...</h1>
-<p>No creas que me olvidé de nuestro intercambio de cartas. Quiero que sea un detalle bonito y todavía estoy preparando la mía para ti.</p>
-<button class="btn" id="open">Descubre cuándo será ❤️</button>
-<section class="reveal hidden" id="reveal">
-<div class="eyebrow">PROMESA OFICIAL</div>
-<div class="date">MAÑANA, 26 DE DICIEMBRE</div>
-<p>¡Sin falta! Mañana hacemos nuestro intercambio de cartas. Quiero terminarla con calma, poner en palabras lo que significas para mí y que guardemos este recuerdo tan nuestro.</p>
-<p class="signature">Con mucho cariño, para ti. ❤️</p>
+<div class="eyebrow">✦ UNA SORPRESA PARA ALGUIEN ESPECIAL ✦</div>
+<div class="envelope" aria-hidden="true">💌</div>
+<h1>Mi vida...</h1>
+<p>Hay algo que no se me ha olvidado. Sé que quedamos en intercambiar nuestras cartas y quiero que sepas que sí estoy preparando la mía. No quería dejar pasar el momento sin recordártelo.</p>
+<button class="btn" id="open" aria-controls="reveal">Abrir mi sorpresa <span class="heart">♥</span></button>
+<section class="reveal hidden" id="reveal" aria-live="polite">
+<div class="eyebrow">NUESTRO PEQUEÑO PLAN</div>
+<div class="date">MAÑANA · 26 DE DICIEMBRE</div>
+<p>Mañana hacemos nuestro intercambio de cartas, como lo prometimos. Quiero entregarte algo hecho con tiempo y con mucho cariño, porque cada palabra que te escriba quiero que sea especial.</p>
+<p class="signature">Será un recuerdo bonito de los dos. ❤️</p>
 </section>
 </main>
 <script>
-document.getElementById('open').addEventListener('click',function(){document.getElementById('reveal').classList.remove('hidden');this.textContent='¡Trato hecho! ❤️';this.disabled=true;});
+document.getElementById('open').addEventListener('click',function(){
+ document.getElementById('reveal').classList.remove('hidden');
+ this.textContent='Promesa hecha ❤️';
+ this.disabled=true;
+});
 </script>
 </body>
 </html>
