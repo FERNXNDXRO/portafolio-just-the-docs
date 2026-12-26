@@ -22,6 +22,13 @@ p{font:16px/1.7 Arial,sans-serif;color:#f0e2e9}
 .letter p{font:16px/1.8 Georgia,serif;color:#f5e8ef;margin:16px 0}
 .signature{color:#ffc6dc!important;font-style:italic;text-align:right;margin-top:24px!important}
 .heart{color:#f5a9c8}
+.dinner{margin-top:28px;padding:22px 17px;background:#392a3a;border:1px solid #9a6d85;border-radius:18px;text-align:center}
+.dinner h2{font-size:25px;color:#ffd0e1;margin:10px 0}
+.dinner p{font:15px/1.6 Arial,sans-serif}
+.choices{display:grid;gap:12px;margin-top:18px}
+.choice{width:100%;padding:16px 14px;border:1px solid #d9a7bd;border-radius:14px;background:#6a465e;color:#fff;font:600 15px Arial,sans-serif;cursor:pointer}
+.choice:hover,.choice:focus-visible{background:#80566f;outline:2px solid #f5c9dc;outline-offset:2px}
+#chosen{margin-top:16px;color:#ffd0e1;font:italic 16px/1.5 Georgia,serif;text-align:center}
 @keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:reduce){.reveal{animation:none}}
 </style>
@@ -53,6 +60,16 @@ p{font:16px/1.7 Arial,sans-serif;color:#f0e2e9}
 <p><strong>Eres el amor de mi vida, mi persona especial y una de las razones más bonitas por las que sonrío. Te amo muchísimo, mi vida. ❤️</strong></p>
 <p class="signature">Con todo mi amor,<br>Tu novio, que te ama muchísimo. ❤️</p>
 </div>
+<section class="dinner">
+<div class="eyebrow">✦ Y AHORA, UNA INVITACIÓN ✦</div>
+<h2>Mañana cenamos juntos ❤️</h2>
+<p>Mi vida, quiero invitarte a cenar. Tú eliges qué plan te gusta más:</p>
+<div class="choices">
+<button class="choice" type="button" data-choice="Cena juntos con mi madrina Santa">🍽️ Cena juntos con mi madrina Santa</button>
+<button class="choice" type="button" data-choice="Cena con Mirta">🌷 Cena con Mirta</button>
+</div>
+<p id="chosen" aria-live="polite"></p>
+</section>
 </section>
 </main>
 <script>
@@ -60,6 +77,12 @@ document.getElementById('open').addEventListener('click',function(){
  document.getElementById('reveal').classList.remove('hidden');
  this.textContent='Con todo mi amor ❤️';
  this.disabled=true;
+});
+document.querySelectorAll('.choice').forEach(function(button){
+ button.addEventListener('click',function(){
+  document.getElementById('chosen').textContent='¡Entonces ese será nuestro plan! Elegiste: '+this.dataset.choice+' ❤️';
+  document.querySelectorAll('.choice').forEach(function(other){other.setAttribute('aria-pressed',String(other===button));});
+ });
 });
 </script>
 </body>
