@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2b1d2c">
+<title>Una sorpresa para ti 💌</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:22px;background:radial-gradient(circle at top,#68435d,#211824 68%);font-family:Georgia,serif;color:#fff}.card{width:min(100%,430px);padding:30px 24px;border:1px solid #a87891;border-radius:25px;background:#302334ef;box-shadow:0 20px 60px #120d18aa;text-align:center}.eyebrow{letter-spacing:3px;color:#efb9d0;font:600 11px Arial,sans-serif}.envelope{font-size:64px;margin:22px 0 12px}h1{font-size:clamp(30px,8vw,40px);line-height:1.1;margin:10px 0 16px}p{font:16px/1.65 Arial,sans-serif;color:#eadde6}.btn{margin-top:18px;border:0;border-radius:30px;padding:15px 22px;background:#e9a9c4;color:#321e2c;font-weight:700;font-size:15px;cursor:pointer}.hidden{display:none}.reveal{margin-top:22px;padding:20px 16px;background:#4b3549;border-radius:18px;border:1px solid #805a76}.date{font-size:27px;color:#ffc6dc;font-weight:bold;margin:8px 0}.signature{color:#ffc6dc;font-style:italic;margin-top:18px}
+</style>
+</head>
+<body>
+<main class="card">
+<div class="eyebrow">✦ UN AVISO ESPECIAL PARA TI ✦</div>
+<div class="envelope">💌</div>
+<h1>Tenemos algo pendiente...</h1>
+<p>No creas que me olvidé de nuestro intercambio de cartas. Quiero que sea un detalle bonito y todavía estoy preparando la mía para ti.</p>
+<button class="btn" id="open">Descubre cuándo será ❤️</button>
+<section class="reveal hidden" id="reveal">
+<div class="eyebrow">PROMESA OFICIAL</div>
+<div class="date">MAÑANA, 26 DE DICIEMBRE</div>
+<p>¡Sin falta! Mañana hacemos nuestro intercambio de cartas. Quiero terminarla con calma, poner en palabras lo que significas para mí y que guardemos este recuerdo tan nuestro.</p>
+<p class="signature">Con mucho cariño, para ti. ❤️</p>
+</section>
+</main>
+<script>
+document.getElementById('open').addEventListener('click',function(){document.getElementById('reveal').classList.remove('hidden');this.textContent='¡Trato hecho! ❤️';this.disabled=true;});
+</script>
+</body>
+</html>
